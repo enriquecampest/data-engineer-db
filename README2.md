@@ -1,0 +1,1 @@
+Esta rama, contiene todo lo elaborado por mi durante el curso de Databricks Engineer, incluye el archivo de configuración de email, para solventar el problema de privacidad del email (en Free edition no funciona, ya que no hay control sobre Git)
